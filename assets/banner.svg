@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Shaman Krishna K — Cloud systems, Backend engineering, Applied AI">
+  <rect width="1280" height="300" rx="18" fill="#101821"/>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#203140" stroke-width="1"/></pattern></defs>
+  <rect x="920" width="360" height="300" fill="url(#grid)" opacity=".65"/>
+  <g fill="none" stroke="#447d8e" stroke-width="2.5"><path d="M989 155l56-65 73 28 70 67-84 48zM1045 90l59 143M1118 118l-14 115M989 155l199 30"/></g>
+  <g fill="#74d6ce"><circle cx="989" cy="155" r="6"/><circle cx="1045" cy="90" r="6"/><circle cx="1118" cy="118" r="6"/><circle cx="1188" cy="185" r="6"/><circle cx="1104" cy="233" r="6"/></g>
+  <rect x="62" y="49" width="5" height="32" rx="2" fill="#74d6ce"/>
+  <text x="84" y="72" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#a4c1c8">ENGINEERING PORTFOLIO</text>
+  <text x="61" y="158" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#f2f5f5">Shaman Krishna K</text>
+  <text x="64" y="211" font-family="Arial, sans-serif" font-size="26" fill="#a9c2cd">Cloud systems  ·  Backend engineering  ·  Applied AI</text>
+  <path d="M64 248H790" stroke="#374753" stroke-width="1"/>
+  <text x="64" y="277" font-family="monospace" font-size="16" fill="#74d6ce">@shaman177</text>
+</svg>
